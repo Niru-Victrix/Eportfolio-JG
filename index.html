@@ -235,24 +235,19 @@
             </div>
 
             <div class="card">
-                <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="af8a8085-2e09-4823-bfcf-931fb0647eb6">
-                    <div class="form-group">
+                <div class="form-group">
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="af8a8085-2e09-4823-bfcf-931fb0647eb6">
                         <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required placeholder="Your Name">
-
+                        <input type="text" name="name" required>
                         <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
-
-                        <label for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject" required placeholder="What's this about?">
-
+                        <input type="email" name="email" required>
                         <label for="message">Message</label>
-                        <textarea id="message" name="message" required placeholder="Your message here..."></textarea>
-                    </div>
+                        <textarea name="message" required></textarea>
+                        <button type="submit" class="cta-button">Send Email</button>
+                    </form>
+                </div>
 
-                    <button type="submit" class="cta-button">Send Message</button>
-                </form>
             </div>
         </section>
     </div>
